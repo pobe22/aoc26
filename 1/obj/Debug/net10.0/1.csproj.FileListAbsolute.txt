@@ -1,0 +1,14 @@
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.GeneratedMSBuildEditorConfig.editorconfig
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.AssemblyInfoInputs.cache
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.AssemblyInfo.cs
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.csproj.CoreCompileInputs.cache
+/home/pobe/Dokumente/code/aoc26/1/bin/Debug/net10.0/1
+/home/pobe/Dokumente/code/aoc26/1/bin/Debug/net10.0/1.deps.json
+/home/pobe/Dokumente/code/aoc26/1/bin/Debug/net10.0/1.runtimeconfig.json
+/home/pobe/Dokumente/code/aoc26/1/bin/Debug/net10.0/1.dll
+/home/pobe/Dokumente/code/aoc26/1/bin/Debug/net10.0/1.pdb
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.dll
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/refint/1.dll
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.pdb
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/1.genruntimeconfig.cache
+/home/pobe/Dokumente/code/aoc26/1/obj/Debug/net10.0/ref/1.dll

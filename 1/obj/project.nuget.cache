@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "IPEZ3Uims0E=",
+  "success": true,
+  "projectFilePath": "/home/pobe/Dokumente/code/aoc26/1/1.csproj",
+  "expectedPackageFiles": [
+    "/home/pobe/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
