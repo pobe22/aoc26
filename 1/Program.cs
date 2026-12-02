@@ -36,10 +36,20 @@ class Program
                                   .Take(3)
                                   .Select(g => g.Key);
 
-        double answer = mostCommonItem.Aggregate((a, x) => a * x);
+        double answerMost = mostCommonItem.Aggregate((a, x) => a * x);
+
+        var leastCommonItem = items.GroupBy(x => x)
+                                  .OrderBy(g => g.Count())
+                                  .Take(3)
+                                  .Select(g => g.Key);
+
+        double answerLeast = leastCommonItem.Aggregate((a, x) => a * x);
 
         Console.WriteLine(string.Join(" ", mostCommonItem));
-        Console.WriteLine(answer);
+        Console.WriteLine(answerMost);
+        Console.WriteLine(string.Join(" ", leastCommonItem));
+        Console.WriteLine(answerLeast);
+
 
     }
 }
